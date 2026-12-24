@@ -1,7 +1,7 @@
 import moshiProcessorUrl from "../../audio-processor.ts?worker&url";
 import { FC, useEffect, useState, useCallback, useRef, MutableRefObject } from "react";
 import eruda from "eruda";
-import { useSearchParams } from "react-router-dom";
+import { useSearchParams } from "react-router";
 import { Conversation } from "../Conversation/Conversation";
 import { Button } from "../../components/Button/Button";
 import { DEFAULT_VOICE_PROMPT, useModelParams } from "../Conversation/hooks/useModelParams";
