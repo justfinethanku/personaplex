@@ -10,7 +10,7 @@ dependencies = [
     "sentencepiece >= 0.2.1, < 0.3",
     "sounddevice == 0.5",
     "sphn >= 0.1.4, < 0.2",
-    "torch >= 2.2.0, < 2.5",
+    "torch >= 2.13.0, < 3",
     "aiohttp>=3.14.4, <4",
 ]
 authors = [{name="Rajarshi Roy", email="rajarshir@nvidia.com"}]
